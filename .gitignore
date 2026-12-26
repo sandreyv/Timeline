@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Swift Package Manager & builds
+.build/
+.swiftpm/
+build/
+dist/
+Package.resolved
+
+# Python & local environment
+__pycache__/
+*.pyc
+.env
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/

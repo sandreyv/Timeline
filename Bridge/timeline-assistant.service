@@ -1,0 +1,17 @@
+[Unit]
+Description=Timeline Codex Assistant Bridge
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/timeline-assistant
+EnvironmentFile=/opt/timeline-assistant/.env
+ExecStart=/bin/bash -lc '/opt/timeline-assistant/Bridge/start-timeline-assistant.sh >> /var/log/timeline-assistant/bridge.log 2>&1'
+Restart=always
+RestartSec=5
+TimeoutStopSec=20
+KillMode=control-group
+
+[Install]
+WantedBy=multi-user.target
